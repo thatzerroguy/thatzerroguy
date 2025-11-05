@@ -34,7 +34,7 @@ I’m a backend developer passionate about building **secure**, **scalable**, an
 ### 🚀 Current Focus
 
 - ⚡ Automating **incident detection and response** using **agentic AI** in a simulated network environment.  
-- 🧩 Setting up **multi-branch CI/CD pipelines** — `devloop` → Render and `main` → GCP (via Kubernetes).  
+- 🧩 Setting up **multi-branch CI/CD pipelines** — `develop` → Render and `main` → GCP (via Kubernetes).  
 - 🌍 Building **five niche tech applications** addressing real-world challenges in **Nigeria, Africa, and globally**.  
 - 🧠 Advancing research on **AI-integrated DevOps** and **quantum-safe security** systems.
 
@@ -64,9 +64,9 @@ I’m a backend developer passionate about building **secure**, **scalable**, an
 
 ### 📊 GitHub Stats
 
-![Ugochukwu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight)
+![Ugochukwu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thatzerroguy&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thatzerroguy&layout=compact&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=thatzerroguy&theme=tokyonight)
 
 ---
 
@@ -82,6 +82,6 @@ My mission is to design **intelligent, automated, and secure systems** that impr
 
 ### 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)  
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youremail@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thatzerroguy)  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thatzerroguy)  
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nd.ugochukwu06@gmail.com)
