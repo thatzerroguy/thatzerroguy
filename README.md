@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Ugochukwu Nduka**
 
-**Backend Developer | DevOps Enthusiast | AI Security Researcher**
+**Backend Developer | Cloud Engineer | AI Security Researcher**
 
 ---
 
